@@ -1,0 +1,88 @@
+{
+  "topics": {
+    "meta-learning": {
+      "name": "如何快速掌握主题",
+      "created_at": "2026-04-08T23:59:13.727213",
+      "last_accessed": "2026-04-08T23:59:13.727213",
+      "concepts": {
+        "熟悉度错觉": {
+          "name": "熟悉度错觉",
+          "status": "learned",
+          "review_count": 1,
+          "last_reviewed": "2026-04-08T23:59:13.735390",
+          "depends_on": [],
+          "key_points": [
+            "大脑把读起来顺畅误认为已经掌握",
+            "能力错觉",
+            "熟悉度错觉"
+          ]
+        },
+        "检索练习": {
+          "name": "检索练习",
+          "status": "learned",
+          "review_count": 1,
+          "last_reviewed": "2026-04-08T23:59:13.736569",
+          "depends_on": [
+            "熟悉度错觉"
+          ],
+          "key_points": [
+            "主动回忆比被动阅读效果好",
+            "先回忆再做",
+            "用力回忆产生记忆结"
+          ]
+        },
+        "间隔重复": {
+          "name": "间隔重复",
+          "status": "learned",
+          "review_count": 1,
+          "last_reviewed": "2026-04-08T23:59:13.738164",
+          "depends_on": [
+            "检索练习"
+          ],
+          "key_points": [
+            "间隔开来复习",
+            "利用遗忘曲线规律",
+            "复习间隔逐渐拉长"
+          ]
+        },
+        "生成效应": {
+          "name": "生成效应",
+          "status": "learned",
+          "review_count": 1,
+          "last_reviewed": "2026-04-08T23:59:13.739050",
+          "depends_on": [
+            "检索练习"
+          ],
+          "key_points": [
+            "自己说出来的理解比读到的更深刻",
+            "向他人解释是最好的学习"
+          ]
+        },
+        "必要难度": {
+          "name": "必要难度",
+          "status": "learned",
+          "review_count": 1,
+          "last_reviewed": "2026-04-08T23:59:13.740016",
+          "depends_on": [],
+          "key_points": [
+            "适当的学习摩擦让记忆更持久",
+            "轻松的反复阅读效果差"
+          ]
+        }
+      },
+      "current_concept": null,
+      "user_provided_concepts": [],
+      "user_advice": [
+        "带着问题学 - 检索练习的应用",
+        "抓核心 - 概念解构，20/80法则",
+        "复盘 - 主动回忆，用自己的话输出"
+      ],
+      "summary": {
+        "learned_count": 5,
+        "total_count": 5,
+        "progress": "初级入门",
+        "session_date": "2026-04-08T23:59:13.742009"
+      }
+    }
+  }
+}
